@@ -1,0 +1,11 @@
+export {DiagnosisGroupMaster} from './DiagnosisGroupMaster';
+export {DiagnosisSubGroupMaster} from './DiagnosisSubGroupmaster';
+export {DiagnosisMaster} from './DiagnosisMaster';
+export{DeficiencyChecklistMaster} from './DeficiencyChecklistMaster';
+export {IcpgroupMaster} from './ICPGroupMaster';
+export{IcpSubGroupMaster} from './ICPSubGroupMaster';
+export {IcpDiagnosisMaster} from './ICPDiagnosisMaster';
+export {ZoneMaster} from './Zonemaster';
+export {BinMaster} from './BinMaster';
+export {JuniorResidentMaster} from './JuniorResidentMaster';
+export {MlcTypeMaster} from './MLCTypeMaster';

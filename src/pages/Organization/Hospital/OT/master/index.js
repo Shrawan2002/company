@@ -1,0 +1,6 @@
+export {AnaesthesiaMaster } from "./AnaesthesiaMaster"
+export {RegionMaster} from "./RegionMaster"
+export {EquipmenttypeMaster} from "./EquipmentTypeMaster"
+export {EquipmentMaster} from "./EquipmentMaster"
+export{OperationtheatreMaster} from "./OperationTheatreMaster"
+export {OTNotesMaster} from "./OTNotesMaster"

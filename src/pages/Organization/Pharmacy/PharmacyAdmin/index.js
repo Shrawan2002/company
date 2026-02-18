@@ -1,0 +1,1 @@
+export { PharmacyAdmin } from "./Admin"

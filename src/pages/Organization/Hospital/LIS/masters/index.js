@@ -1,0 +1,30 @@
+export { TestMainGroupMaster } from './TestMainGroupMaster';
+export { TestSubGroupMaster } from './TestSubGroupMaster';
+export { CategoryMaster } from './CategoryMaster';
+export { SpecimenMaster } from './SpecimenMaster';
+export { DiscountsMaster } from './DiscountsMaster';
+export { OutSourceLabMaster } from './OutSourceLabMaster';
+export { LabDiagnosisMaster } from './LabDiagnosisMaster';
+export { RemarksMaster } from './RemarksMaster';
+export { ReasonsMaster } from './ReasonMaster';
+export { AntimicrobialsMaster } from './AntiMicrobialsMaster';
+export { SensitivityMaster } from './SensitivityMaster';
+export { MachineMaster } from './MachineMaster';
+export { DiscountAuhtorityMaster } from './DiscountAuthorityMaster';
+export { LisSponsorMaster } from './LisSponsorMaster';
+export { LisTemplatesMaster } from './LisTemplatesMaster';
+export { LisReferralMaster } from './LisReferralMaster';
+export { LisRateListMaster } from './LisRateListMaster';
+export { PriceListBedCategoryWise } from './PriceListBedCategoryWise';
+export { LisPriceListMaster } from './LisPriceListMaster';
+export { TestPriceManagement } from './TestPriceManagement';
+export { CollectionCenterMaster } from './CollectionCenterMaster';
+export { LabAuthorityDoctorMaster } from './LabAuthorityDoctorMaster';
+export { MachineTestItemMapping } from './MachineTestItemMapping';
+export { ReferralShareSetup } from './ReferralShareSetup';
+export { DoctorShareSetup } from './DoctorShareSetup';
+export { LisTestMaster } from './LisTestMaster';
+export { LisTestPanelMaster } from './LisTestPanelMaster';
+export {UserAuthorityMaster} from "./UserAuthorityMaster"
+export {LisUnitMaster} from "./LisUnitMaster";
+export {TubeTypeMaster} from "./TubeTypeMaster"

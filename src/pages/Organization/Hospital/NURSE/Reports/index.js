@@ -1,0 +1,1 @@
+export { RoomStatusReport } from './RoomStatusReport';
